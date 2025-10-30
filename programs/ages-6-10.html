@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ages 6-10: Interactive Quiz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/age-groups.css">
+    <style>
+        /* Modern Quiz Specifics (Enhancing age-groups.css logic) */
+        .quiz-page-layout {
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        .quiz-box {
+            padding: 40px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 5px solid #3b82f6;
+        }
+        .question-text {
+            font-size: 24px;
+            color: #1e40af; /* Blue-700 */
+        }
+        /* Ensure option-card styles from age-groups.css are clean and modern */
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo"><a href="../index.html">Shiksha Suraksha</a></div>
+    </header>
+
+    <main class="quiz-page-layout">
+        <h1 class="page-title" style="color: #3b82f6; text-align: center;">Safety Quiz: What is Your Safe Spot?</h1>
+        <p class="instruction" style="text-align: center; margin-bottom: 30px;">Choose the best course of action for each disaster scenario to earn your safety badge!</p>
+        
+        <div id="quiz-box" class="quiz-box">
+            <p id="question-text" class="question-text">Question loading...</p>
+            
+            <div id="options-container" class="options-container">
+                </div>
+            
+            <div class="quiz-controls">
+                <button id="submit-btn" class="btn btn-primary" style="padding: 12px 25px;">Submit Answer</button>
+                <button id="next-btn" class="btn btn-primary" style="display:none; background-color: #10b981;">Next Question</button>
+            </div>
+            
+            <p id="feedback" class="feedback"></p>
+        </div>
+        
+        <div id="completion-message" class="completion-message" style="display:none; text-align: center; padding: 50px; background-color: #d1fae5; border-radius: 12px;">
+            <h2>Quiz Completed!</h2>
+            <p style="font-size: 20px;">You've earned your **Safety Cadet Badge**! Keep practicing these skills.</p>
+        </div>
+    </main>
+    
+    <script src="../js/quiz-logic.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiksha Suraksha - Disaster Preparedness Platform</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        /* Specific Styles for Home Page */
+        .home-hero {
+            background-color: #f0fdf4; /* Green-50 */
+            padding: 100px 40px;
+            text-align: center;
+            border-bottom: 5px solid #10b981; /* Green-500 */
+        }
+        .home-hero h1 {
+            font-size: 52px;
+            color: #1f2937;
+            margin-bottom: 15px;
+        }
+        .home-hero p {
+            font-size: 22px;
+            color: #4b5563;
+        }
+        .age-programs-section {
+            padding: 60px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .program-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: block;
+        }
+        .program-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        .program-card h2 {
+            font-size: 28px;
+            margin-top: 15px;
+        }
+        .card-0-5 { border-top: 5px solid #f59e0b; }
+        .card-6-10 { border-top: 5px solid #3b82f6; }
+        .card-11-18 { border-top: 5px solid #dc2626; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo"><a href="index.html">Shiksha Suraksha</a></div>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="login.html" class="btn btn-primary">Login / Access</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home-hero">
+            <h1>Empowering India's Future with Safety Education</h1>
+            <p>An adaptive, gamified digital platform for schools and colleges, transforming preparedness into practice.</p>
+            <a href="#programs" class="btn btn-primary" style="margin-top: 25px; font-size: 18px; padding: 12px 30px;">Explore Programs</a>
+        </section>
+
+        <section id="programs" class="age-programs-section">
+            <h2 style="text-align: center; font-size: 36px; color: #1f2937; margin-bottom: 10px;">Select Your Learning Program</h2>
+            <p style="text-align: center; color: #4b5563; font-size: 18px;">Content tailored to cognitive stage and regional risk.</p>
+            
+            <div class="program-grid">
+                <a href="programs/ages-0-5.html" class="program-card card-0-5">
+                    <span style="font-size: 60px;">👶</span>
+                    <h2>Ages 0-5 (Pre-School)</h2>
+                    <p>Animated stories and simple action demonstrations like "Drop, Cover, and Hold On."</p>
+                    <span style="display: block; margin-top: 15px; font-weight: bold; color: #f59e0b;">Start Awareness →</span>
+                </a>
+                
+                <a href="programs/ages-6-10.html" class="program-card card-6-10">
+                    <span style="font-size: 60px;">🎒</span>
+                    <h2>Ages 6-10 (Primary School)</h2>
+                    <p>Interactive, image-based quizzes to reinforce visual recognition and decision-making.</p>
+                    <span style="display: block; margin-top: 15px; font-weight: bold; color: #3b82f6;">Take Quiz →</span>
+                </a>
+
+                <a href="programs/ages-11-18.html" class="program-card card-11-18">
+                    <span style="font-size: 60px;">🎮</span>
+                    <h2>Ages 11-18 (Secondary School)</h2>
+                    <p>Immersive 2D/3D video game simulation to develop practical, procedural knowledge.</p>
+                    <span style="display: block; margin-top: 15px; font-weight: bold; color: #dc2626;">Launch Simulation →</span>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
