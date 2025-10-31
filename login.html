@@ -1,101 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Login - Shiksha Suraksha</title>
-    <link rel="stylesheet" href="css/main.css">
-    <style>
-        /* Specific Styles for Login Page */
-        .login-wrapper {
-            max-width: 900px;
-            margin: 60px auto;
-            display: flex;
-            background-color: white;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-            overflow: hidden;
-        }
-        .login-form-area {
-            flex: 1;
-            padding: 40px;
-            background-color: #fff;
-            border-right: 1px solid #eee;
-        }
-        .age-gates-area {
-            flex: 1;
-            padding: 40px;
-            background-color: #f7f8fa;
-        }
-        .login-form-area h2, .age-gates-area h2 {
-            color: #1f2937;
-            margin-bottom: 30px;
-            border-bottom: 2px solid var(--primary-color);
-            padding-bottom: 10px;
-        }
-        .input-group { margin-bottom: 20px; }
-        .input-group label { font-weight: 600; color: #4b5563; }
-        .input-group input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; }
-        
-        .age-link-card {
-            display: block;
-            margin-bottom: 15px;
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            font-weight: bold;
-            color: white;
-            text-decoration: none;
-            transition: transform 0.2s;
-        }
-        .age-link-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-        }
-        .age-0-5 { background-color: #f59e0b; /* Amber */ }
-        .age-6-10 { background-color: #3b82f6; /* Blue */ }
-        .age-11-18 { background-color: #dc2626; /* Red */ }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Shiksha Suraksha</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+      color: #1f2937;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 90%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #2563eb;
+      margin-bottom: 30px;
+      font-weight: 700;
+    }
+
+    .logo svg {
+      width: 45px;
+      height: 45px;
+      animation: rotate 5s linear infinite;
+    }
+
+    @keyframes rotate {
+      to { transform: rotate(360deg); }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #1e40af;
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      transition: 0.2s;
+    }
+
+    input:focus {
+      border-color: #2563eb;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    .link {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .link a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .link a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-    <header class="navbar">
-        <div class="logo"><a href="index.html">Shiksha Suraksha</a></div>
-    </header>
-
-    <main class="container">
-        <div class="login-wrapper">
-            <div class="login-form-area">
-                <h2>Institution & Staff Login</h2>
-                <form id="login-form">
-                    <div class="input-group">
-                        <label for="username">Username / Institution ID</label>
-                        <input type="text" id="username" required>
-                    </div>
-                    <div class="input-group">
-                        <label for="password">Password</label>
-                        <input type="password" id="password" required>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px;">Sign In</button>
-                </form>
-            </div>
-
-            <div class="age-gates-area">
-                <h2>Direct Student Access</h2>
-                <p style="margin-bottom: 20px;">Or select your age group to begin your safety training immediately.</p>
-                
-                <a href="programs/ages-0-5.html" class="age-link-card age-0-5">
-                    Ages 0-5 (Pre-School) - Animated Awareness
-                </a>
-                <a href="programs/ages-6-10.html" class="age-link-card age-6-10">
-                    Ages 6-10 (Primary) - Interactive Quizzes
-                </a>
-                <a href="programs/ages-11-18.html" class="age-link-card age-11-18">
-                    Ages 11-18 (Secondary) - Simulation Games
-                </a>
-            </div>
-        </div>
-    </main>
-
-    <script src="js/main.js"></script>
+  <div class="login-box">
+    <div class="logo">
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" fill="#2563eb" />
+        <circle cx="20" cy="20" r="10" fill="white" />
+        <circle cx="20" cy="20" r="5" fill="#34d399" />
+      </svg>
+      <h1>DisasterReady</h1>
+    </div>
+    <h2>Login</h2>
+    <form>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" required />
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" required />
+      </div>
+      <button type="submit">Login</button>
+    </form>
+    <div class="link">
+      <p>Don't have an account? <a href="sign.html">Sign up</a></p>
+    </div>
+  </div>
 </body>
 </html>
